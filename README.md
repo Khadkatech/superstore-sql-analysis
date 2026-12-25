@@ -22,6 +22,7 @@ SQL (SQLite), Python (pandas, matplotlib) for loading the data and drawing chart
 | Discounts | Average profit per order line is $66.90 with no discount and $26.50 at 1 to 20%, but -$77.86 at 21 to 40% and -$106.71 above 40% |
 | Segment | Home Office has the highest margin (14.0%). Consumer brings in the most profit in dollars |
 
+
 ![Average profit by discount level](images/profit_by_discount.png)
 ![Total profit by sub-category](images/profit_by_subcategory.png)
 
