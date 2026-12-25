@@ -41,7 +41,12 @@ SQL (SQLite), Python (pandas, matplotlib) for loading the data and drawing chart
 - Build a Power BI dashboard from the same data.
 
 ## How to run
-Load `Sample - Superstore.csv` into SQLite as a table named `orders`, then run the queries in `superstore_analysis.sql`.
+## Data
+Public Superstore sales sample, downloaded from [Kaggle](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final). The data is not included in this repository.
 
+## How to run
+1. Download the CSV from the Kaggle link above.
+2. Load it into SQLite as a table named `orders`.
+3. Run the queries in `superstore_analysis.sql`.
 ## Author
 Bijay Khadka, MRes AI in Business | [LinkedIn](https://www.linkedin.com/in/bijaykhadka-ai)
