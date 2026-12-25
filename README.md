@@ -23,8 +23,8 @@ SQL (SQLite), Python (pandas, matplotlib) for loading the data and drawing chart
 | Segment | Home Office has the highest margin (14.0%). Consumer brings in the most profit in dollars |
 
 
-![Average profit by discount level](images/profit_by_discount.png)
-![Total profit by sub-category](images/profit_by_subcategory.png)
+![Average profit by discount level](profit_by_discount.png)
+![Total profit by sub-category](profit_by_subcategory.png)
 
 ## Recommendations
 - Limit discounts above 20%, starting with tables and bookcases.
